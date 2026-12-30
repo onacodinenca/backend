@@ -18,7 +18,14 @@
     h1{font-size:clamp(28px,4vw,38px);letter-spacing:-.04em;line-height:1.16;margin:0 0 6px}
     .sub{color:var(--muted);margin:0 0 24px}
     .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-    a.tool{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-top:3px solid var(--ona);border-radius:12px;padding:clamp(14px,2vw,24px);box-shadow:0 4px 14px #25341a08;background:white}
+    .tool{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-top:3px solid var(--ona);border-radius:12px;padding:clamp(14px,2vw,24px);box-shadow:0 4px 14px #25341a08;background:white}
+    h2{font-size:22px;letter-spacing:-.03em;margin:34px 0 4px}
+    h2+.sub{margin-bottom:16px}
+    .links{display:flex;flex-wrap:wrap;gap:8px}
+    .links a.go{text-decoration:none}
+    .links a.alt{background:var(--soft);color:var(--leaf);border:1px solid var(--line)}
+    .links a.go:focus-visible{outline:3px solid var(--ona);outline-offset:2px}
+    .tip{font-size:13px;color:var(--muted);margin:12px 0 0}
     a.tool:hover{box-shadow:inset 0 0 0 2px var(--ona)}
     a.tool:focus-visible{outline:3px solid var(--ona);outline-offset:3px}
     .name{font-size:20px;font-weight:700;letter-spacing:-.02em;color:var(--leaf)}
@@ -31,6 +38,7 @@
   <header class="ona"><img src="logo.png" width="38" height="38" alt=""><b>Ona<span>Codinenca</span></b><em>Eines internes</em></header>
   <main>
     <h1>Eines de la ràdio</h1>
+    <h2>Panells</h2>
     <p class="sub">Tria l'eina. Cada una et demanarà entrar amb el correu autoritzat.</p>
     <div class="tools">
       <a class="tool" href="https://ona-panell.radio-e42.workers.dev/" target="_top">
@@ -44,7 +52,34 @@
         <span class="go">Entra a Eix59 ›</span>
       </a>
     </div>
-    <p class="note">L'accés està protegit amb Cloudflare Access. Si no tens permís, demana'l a la direcció de la ràdio.</p>
+    <p class="note">L'accés als panells està protegit amb Cloudflare Access. Si no tens permís, demana'l a la direcció de la ràdio.</p>
+
+    <h2>Directes especials</h2>
+    <p class="sub">Les eines dels programes especials: què veu el públic i des d'on es controla.</p>
+    <div class="tools">
+      <div class="tool">
+        <div class="name">🎱 Quinto de Reis</div>
+        <div class="desc">Partida en directe el 6 de gener: pàgina del públic i quiron per al vídeo.</div>
+        <div class="links">
+          <a class="go" href="https://onacodinenca.github.io/quinto/" target="_top">Pàgina del públic ›</a>
+          <a class="go alt" href="https://onacodinenca.github.io/quinto/prova/" target="_top">Pàgina de prova</a>
+        </div>
+        <p class="tip">El panell i el quiron funcionen a l'ordinador de l'estudi: obre «Engega el quiron» de la carpeta del Quinto. La clau del panell no es comparteix.</p>
+      </div>
+      <div class="tool">
+        <div class="name">🗳️ Eleccions</div>
+        <div class="desc">Giny de resultats: les dades s'entren al full de càlcul i surten al web, a l'OBS i a les xarxes.</div>
+        <div class="links">
+          <a class="go" href="https://docs.google.com/spreadsheets/d/1e6iMBITaT4oST5oIbllKUnfcdV664T-v2K8KvSZ2J0k/edit" target="_blank" rel="noopener">Entrada de dades ›</a>
+          <a class="go alt" href="https://onacodinenca.github.io/eleccions/" target="_top">Giny</a>
+          <a class="go alt" href="https://onacodinenca.github.io/eleccions/obs.html" target="_top">OBS faldó</a>
+          <a class="go alt" href="https://onacodinenca.github.io/eleccions/obs.html?modo=complet" target="_top">OBS complet</a>
+          <a class="go alt" href="https://onacodinenca.github.io/eleccions/obs.html?modo=ticker" target="_top">OBS ticker</a>
+          <a class="go alt" href="https://onacodinenca.github.io/eleccions/xarxes.html" target="_top">Xarxes</a>
+        </div>
+        <p class="tip">El full de càlcul demana entrar amb el compte de Google que hi té permís.</p>
+      </div>
+    </div>
   </main>
 </body>
 </html>
