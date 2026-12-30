@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Eines internes · Ona Codinenca</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <style>
+    :root { --green: #7A9A01; --green-dark: #5E7700; --navy: #2C3E50; --muted: #5f6a5a; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f4f6ef; color: #1f2a1a; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+    main { width: 100%; max-width: 640px; text-align: center; }
+    .logo { width: 72px; height: 72px; border-radius: 18px; }
+    h1 { font-size: 24px; margin: 14px 0 4px; color: var(--navy); }
+    .sub { color: var(--muted); margin: 0 0 28px; font-size: 15px; }
+    .tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    a.tool { display: block; text-align: left; text-decoration: none; color: inherit; background: #fff; border: 1px solid #dfe3d6; border-radius: 16px; padding: 22px; transition: transform .12s, box-shadow .12s, border-color .12s; }
+    a.tool:hover, a.tool:focus-visible { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,.08); border-color: var(--green); outline: none; }
+    .icon { font-size: 28px; }
+    .name { font-weight: 700; font-size: 18px; margin: 8px 0 4px; color: var(--green-dark); }
+    .desc { font-size: 14px; color: var(--muted); line-height: 1.45; }
+    .go { margin-top: 14px; font-weight: 600; font-size: 14px; color: var(--green-dark); }
+    .note { margin-top: 26px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="logo.svg" alt="Ona Codinenca">
+    <h1>Eines internes d'Ona Codinenca</h1>
+    <p class="sub">Accés només per a l'equip de la ràdio.</p>
+    <div class="tools">
+      <a class="tool" href="https://ona-panell.radio-e42.workers.dev/" target="_top">
+        <div class="icon">📱</div>
+        <div class="name">Panell de l'app</div>
+        <div class="desc">Avisos push i targetes de l'app (Quinto, actes especials…).</div>
+        <div class="go">Entra ›</div>
+      </a>
+      <a class="tool" href="https://eix59-publicador.radio-e42.workers.dev/" target="_top">
+        <div class="icon">📰</div>
+        <div class="name">Eix59</div>
+        <div class="desc">Titulars de l'informatiu a X i avisos de Telegram als redactors.</div>
+        <div class="go">Entra ›</div>
+      </a>
+    </div>
+    <p class="note">Cada eina demana entrar amb el teu correu autoritzat (Cloudflare Access).</p>
+  </main>
+</body>
+</html>
