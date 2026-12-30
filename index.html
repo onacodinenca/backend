@@ -17,6 +17,9 @@
     .ona em{font:700 12px system-ui;letter-spacing:.1em;text-transform:uppercase;border-left:2px solid var(--ona);padding-left:14px;font-style:normal}
     h1{font-size:clamp(28px,4vw,38px);letter-spacing:-.04em;line-height:1.16;margin:0 0 6px}
     .sub{color:var(--muted);margin:0 0 24px}
+    .enter{display:inline-block;background:var(--leaf);color:white;text-decoration:none;font:650 16px/1.4 system-ui;padding:12px 20px;border-radius:9px;margin-top:6px}
+    .enter:hover{background:var(--ona)}
+    .enter:focus-visible{outline:3px solid var(--ona);outline-offset:3px}
     .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
     .tool{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-top:3px solid var(--ona);border-radius:12px;padding:clamp(14px,2vw,24px);box-shadow:0 4px 14px #25341a08;background:white}
     h2{font-size:22px;letter-spacing:-.03em;margin:34px 0 4px}
@@ -38,50 +41,9 @@
   <header class="ona"><img src="logo.png" width="38" height="38" alt=""><b>Ona<span>Codinenca</span></b><em>Eines internes</em></header>
   <main>
     <h1>Eines de la ràdio</h1>
-    <h2>Panells</h2>
-    <p class="sub">Tria l'eina. Cada una et demanarà entrar amb el correu autoritzat.</p>
-    <div class="tools">
-      <a class="tool" href="https://ona-panell.radio-e42.workers.dev/" target="_top">
-        <div class="name">📱 Panell de l'app</div>
-        <div class="desc">Avisos push i targetes de l'app: el Quinto, actes especials, el Marcador.</div>
-        <span class="go">Entra al panell ›</span>
-      </a>
-      <a class="tool" href="https://eix59-publicador.radio-e42.workers.dev/" target="_top">
-        <div class="name">📰 Eix59</div>
-        <div class="desc">Titulars de l'informatiu a X, calendari, Instagram i avisos de Telegram als redactors.</div>
-        <span class="go">Entra a Eix59 ›</span>
-      </a>
-    </div>
-    <p class="note">L'accés als panells està protegit amb Cloudflare Access. Si no tens permís, demana'l a la direcció de la ràdio.</p>
-
-    <h2>Directes especials</h2>
-    <p class="sub">Les eines dels programes especials: què veu el públic i des d'on es controla.</p>
-    <div class="tools">
-      <div class="tool">
-        <div class="name">🎱 Quinto de Reis</div>
-        <div class="desc">Partida en directe el 6 de gener: pàgina del públic i quiron per al vídeo.</div>
-        <div class="links">
-          <a class="go" href="https://onacodinenca.github.io/quinto/" target="_top">Pàgina del públic ›</a>
-          <a class="go alt" href="https://onacodinenca.github.io/quinto/prova/" target="_top">Pàgina de prova</a>
-          <a class="go alt" href="http://localhost:8107/quiron" target="_blank" rel="noopener">OBS quiron</a>
-          <a class="go alt" href="http://localhost:8107/zoom" target="_blank" rel="noopener">Pantalla Zoom</a>
-        </div>
-        <p class="tip">El quiron i la pantalla de Zoom només funcionen a l'ordinador de l'estudi, amb «Engega el quiron» obert (carpeta del Quinto). A l'OBS, afegeix una font de navegador de 1920×1080 amb l'adreça <code>http://localhost:8107/quiron</code>. El panell té clau i no s'enllaça aquí.</p>
-      </div>
-      <div class="tool">
-        <div class="name">🗳️ Eleccions</div>
-        <div class="desc">Giny de resultats: les dades s'entren al full de càlcul i surten al web, a l'OBS i a les xarxes.</div>
-        <div class="links">
-          <a class="go" href="https://docs.google.com/spreadsheets/d/1e6iMBITaT4oST5oIbllKUnfcdV664T-v2K8KvSZ2J0k/edit" target="_blank" rel="noopener">Entrada de dades ›</a>
-          <a class="go alt" href="https://onacodinenca.github.io/eleccions/" target="_top">Giny</a>
-          <a class="go alt" href="https://onacodinenca.github.io/eleccions/obs.html" target="_top">OBS faldó</a>
-          <a class="go alt" href="https://onacodinenca.github.io/eleccions/obs.html?modo=complet" target="_top">OBS complet</a>
-          <a class="go alt" href="https://onacodinenca.github.io/eleccions/obs.html?modo=ticker" target="_top">OBS ticker</a>
-          <a class="go alt" href="https://onacodinenca.github.io/eleccions/xarxes.html" target="_top">Xarxes</a>
-        </div>
-        <p class="tip">El full de càlcul demana entrar amb el compte de Google que hi té permís.</p>
-      </div>
-    </div>
+    <p class="sub">Els panells i les eines dels directes especials són en una pàgina tancada. Cal entrar amb un correu autoritzat: rebràs un codi per correu.</p>
+    <a class="enter" href="https://ona-eines.radio-e42.workers.dev/" target="_top">Entra a les eines ›</a>
+    <p class="note">Si no tens permís, demana'l a la direcció de la ràdio.</p>
   </main>
 </body>
 </html>
